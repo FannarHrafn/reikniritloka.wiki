@@ -10,4 +10,4 @@ this is the cheapest option in the shop for health and it has a gold efficiency 
 Null-magic mantle: 25 magic resist for 450 gold
 the cheapest option for magic resist is already way more inefficient as you pay 18 gold per point of magic resist
 
-gold efficiency being calculated as _eff = stats/item price_ this gives us how much gold per point of stat bought costs us
+gold efficiency being calculated as _eff = item price/stats on item_ this gives us how much gold per point of stat bought costs us
