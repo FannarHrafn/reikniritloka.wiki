@@ -1,6 +1,6 @@
 in the game league of legends all players have 6 inventory slots and can buy items from a shop with gold they earn during gameplay to equip their champions with, some of those items raise your champions health, armor and magic resist.
 
-i want to make a program capable of calculating which items to buy for the most effective health based on how much gold you have to spend at the shop and how much health you already have, maybe even calculate both most effective purchases to negate attacks and most effective purchases to negate magic.
+i want to make a program capable of calculating which items to buy for the most effective health based on how much gold you have to spend at the shop, how much health you already have and how many inventory slots you have open, maybe even calculate both most effective purchases to negate attacks and most effective purchases to negate magic.
 
 to get an idea of gold efficiency i start by taking the cheapest option for each stat that you can buy for example:
 
@@ -51,5 +51,7 @@ with passive:
 25 magic resist for 450 gold  
 150% base health regeneration for 450 gold  
 for a total gold value of 1566.67 or 130.56% gold efficiency with passive active
+
+when thinking about the program i'm thinking that i would probably have it buy as many basic components as it can first alternating between buying ruby crystals and cloth armor/null-magic based on which purchase would result in higher effective health and after it fills all available slots then have it check for what would be the most effective purchase to combine the components it already has until it reaches a fully completed item at which point it would start again making sure not to buy the same item though as unique passives from items don't stack and thus you never want to buy more than one adaptive helm for example(that's why they are named UNIQUE passives).
 
 gold efficiency being calculated as _eff = item price/stats on item_ this gives us how much gold per point of stat bought costs us
