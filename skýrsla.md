@@ -21,6 +21,6 @@ armor usually costs less than magic resist due to attack damage being more preva
 
 Items bought in league work in the way that you first buy basic components like the ones above and then upgrade and/or combine them until you get a completed item that offers something unique for example:
 
-![](https://imgur.com/jOqvts5)
+![](https://github.com/FannarHrafn/reikniritloka/blob/master/images%20for%20wiki/adaptive%20helm.PNG)
 
 gold efficiency being calculated as _eff = item price/stats on item_ this gives us how much gold per point of stat bought costs us
