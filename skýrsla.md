@@ -23,4 +23,8 @@ Items bought in league work in the way that you first buy basic components like 
 
 ![](https://github.com/FannarHrafn/reikniritloka/blob/master/images%20for%20wiki/adaptive%20helm.PNG)
 
+Its build path or "Recipe" is shown below, numbers in parenthesis is the gold spent to combine the lesser items, numbers not paranthesis is how much gold spent total to own that item
+
+![](https://github.com/FannarHrafn/reikniritloka/blob/master/images%20for%20wiki/adaptive%20recipe.PNG)
+
 gold efficiency being calculated as _eff = item price/stats on item_ this gives us how much gold per point of stat bought costs us
