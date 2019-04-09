@@ -31,4 +31,25 @@ above you see that the recipe combines a Ruby crystal and null-magic mantle into
 
 ![](https://github.com/FannarHrafn/reikniritloka/blob/master/images%20for%20wiki/spectres%20cowl.PNG)
 
+you might notice it only gains 100 health along with gaining a unique passive, this means that health wise it is inefficient compared to the Ruby crystal as each point of health costs 3,5 gold but this gold efficiency doesn't account for the freed up inventory slot that we got from combining two of our items into one which could let us purchase another item such as a ruby crystal for example
+
+on the topic of unique passives, these prove to be literally impossible to calculate efficiency for in some cases such as adaptive helms passive as its efficiency is based on what ability damage its blocking during gameplay but in other cases like spectre's cowl its possible to find efficiency as its passive just increases health regeneration for a small period of time based on the cheapest option for health regen.
+
+![](https://vignette.wikia.nocookie.net/leagueoflegends/images/0/0f/Rejuvenation_Bead_item.png/revision/latest?cb=20171221231053)
+
+Rejuvenation bead: 50% base health regeneration for 150 gold, 3 gold per point of regen
+
+first lets calculate gold efficiency of spectre's cowl without the passive:
+
+250 health for 666.67 gold  
+25 magic resist for 450 gold  
+for a total gold value of 1116.67 or 93.06% gold efficiency without the passive
+
+with passive:
+
+250 health for 666.67 gold  
+25 magic resist for 450 gold  
+150% base health regeneration for 450 gold  
+for a total gold value of 1566.67 or 130.56% gold efficiency with passive active
+
 gold efficiency being calculated as _eff = item price/stats on item_ this gives us how much gold per point of stat bought costs us
