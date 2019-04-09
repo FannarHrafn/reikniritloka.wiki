@@ -27,4 +27,8 @@ Its build path or "Recipe" is shown below, numbers in parenthesis is the gold sp
 
 ![](https://github.com/FannarHrafn/reikniritloka/blob/master/images%20for%20wiki/adaptive%20recipe.PNG)
 
+above you see that the recipe combines a Ruby crystal and null-magic mantle into a Spectre's cowl shown below:
+
+![](https://github.com/FannarHrafn/reikniritloka/blob/master/images%20for%20wiki/spectres%20cowl.PNG)
+
 gold efficiency being calculated as _eff = item price/stats on item_ this gives us how much gold per point of stat bought costs us
