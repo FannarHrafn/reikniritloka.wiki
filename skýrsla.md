@@ -4,10 +4,17 @@ i want to make a program capable of calculating which items to buy for the most 
 
 to get an idea of gold efficiency i start by taking the cheapest option for each stat that you can buy for example:
 
+![](https://vignette.wikia.nocookie.net/leagueoflegends/images/8/82/Ruby_Crystal_item.png/revision/latest?cb=20171221231159)
+
 Ruby crystal: 150 health for 400 gold
 this is the cheapest option in the shop for health and it has a gold efficiency of 2,66... gold per point of health
 
 Null-magic mantle: 25 magic resist for 450 gold
 the cheapest option for magic resist is already way more inefficient as you pay 18 gold per point of magic resist
+
+Cloth armor: 15 armor for 300 gold
+armor usually costs less than magic resist due to attack damage being more prevalent in the game than ability damage and thus armor needs to be more readily available than magic resist, 20 gold per point of armor
+
+Items bought in league work in the way that you first buy basic components like the ones above and then upgrade and/or combine them until you get a completed item that offers something unique
 
 gold efficiency being calculated as _eff = item price/stats on item_ this gives us how much gold per point of stat bought costs us
