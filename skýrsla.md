@@ -6,6 +6,7 @@ to get an idea of gold efficiency i start by taking the cheapest option for each
 
 Ruby crystal: 150 health for 400 gold
 this is the cheapest option in the shop for health and it has a gold efficiency of 2,66... gold per point of health
+
 Null-magic mantle: 25 magic resist for 450 gold
 the cheapest option for magic resist is already way more inefficient as you pay 18 gold per point of magic resist
 
