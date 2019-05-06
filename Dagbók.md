@@ -15,3 +15,4 @@ Hugmynd skýrð og skýrsla og wiki með flottum myndum gerð, myndir koma frá 
 
 
 # 3. Maí
+
