@@ -1,4 +1,4 @@
-#Skýrsla:
+# Skýrsla:
 [https://github.com/FannarHrafn/reikniritloka/wiki/sk%C3%BDrsla](https://github.com/FannarHrafn/reikniritloka/wiki/sk%C3%BDrsla)
 
 # Dagbók:
