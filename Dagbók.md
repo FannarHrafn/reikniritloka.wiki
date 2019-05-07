@@ -43,3 +43,10 @@ Fékk tölvupóst frá þér um að það vantaði dagbók og verkáætlun ásam
 ## Vinna gerð:
 
 Gerði þessa dagbók sem ég mun þá byrja uppfæra núna ásamt skýringu á hvað ég er að nota og heimildir og svona
+
+# 7. Maí
+Eftir að taka mér pásu síðasta dag þá fékk nokkrar hugmyndir um hvernig ég gæti betur nýtt kóðan og hvernig ég gæti lagað sum vandamál sem voru að angra mig og gat unnið á þessu í tímanum með betri færni. Ég náði að klára grunn virknina í tímanum vegna nýrru hugmyndina og getur forritið núna tekið inn allt sem það þarf og farið í búðina fyrir þig og kaupir bestu hlutina sem það getur fyrir peninginn sem það fær að nota, það einnig hættir að kaupa á réttan hátt með því að reyna að komast eins langt að því sem þér vantar næst í staðinn fyrir að bara kaupa fullt af "Ruby crystals" eftir fyrsta tier 3 hlutinn sem er það sem gerðist í fyrstu tilraunum, ég get núna sagt að allt sem kemur eftir þetta er bara púss og bón en ég er núna samt vel að pæla að reyna að nota Total Effective Health versus Magic and Attack Damage formúluna núna þar sem ég trúi að það mundi bara taka smá formúlu breytingar og nokkra extra parameters í sum föll en annars þá gæti það alveg virkað held ég en ég skal athuga það á morgun
+
+## Vinna gerð:
+
+Kláraði mest allt tengt aðal verki forritsins núna er bara að gera þetta fínt og fallegt og comments
