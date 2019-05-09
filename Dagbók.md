@@ -50,3 +50,9 @@ Eftir að taka mér pásu síðasta dag þá fékk nokkrar hugmyndir um hvernig 
 ## Vinna gerð:
 
 Kláraði mest allt tengt aðal verki forritsins núna er bara að gera þetta fínt og fallegt og comments
+
+# 9. Maí
+Bætti við smá meira logic svo það veit betur hvenær það á að stoppa og  geyma restina af peningum og bætti við user interface while loop sem sér um að þetta lýti allt vel út og hægt er að gera það sem maður vill,  einnig lét comment á all
+
+## Vinna gerð:
+meira logic við að vita hvenær hann ætti að hætta og comments annars er þetta núna búið
